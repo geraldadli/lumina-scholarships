@@ -36,7 +36,7 @@
     "@firebase/rules-unit-testing": "^6.0.0",
     "@types/node": "^26.6.6",
     "firebase": "^13.4.0",
-    "firebase-tools": "^15.36.0",
+    "firebase-tools": "^16.0.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
